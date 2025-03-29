@@ -1,5 +1,3 @@
 # Navigation
 
-[Installation][install]
-
-[install]: ./Installation.md "Installation instructions"
+[Installation](wiki/Installation)
