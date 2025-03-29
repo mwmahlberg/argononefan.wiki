@@ -1,3 +1,3 @@
 # Navigation
 
-[Installation](wiki/Installation)
+[Installation](Installation)
